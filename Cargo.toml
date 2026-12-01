@@ -1,0 +1,12 @@
+[package]
+name = "cakemc-minecraft-transpiler"
+version = "0.1.0"
+edition = "2024"
+description = "A transpiler for mcfunction files across multiple minecraft versions."
+license = "MIT"
+
+
+
+
+
+[dependencies]
