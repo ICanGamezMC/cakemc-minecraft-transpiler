@@ -4,7 +4,10 @@ version = "0.1.0"
 edition = "2024"
 description = "A transpiler for mcfunction files across multiple minecraft versions."
 license = "MIT"
-
+repository = "https://github.com/ICanGamezMC/cakemc-minecraft-transpiler"
+readme = "README.md"
+keywords = ["minecraft", "datapack", "compiler"]
+categories = ["development-tools"]
 
 
 
