@@ -3,3 +3,4 @@ pub mod traits;
 pub mod command_list;
 pub mod selections;
 pub mod uuid;
+pub mod r#macro;
