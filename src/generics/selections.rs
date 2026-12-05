@@ -70,3 +70,49 @@ pub enum ValueModifier{
     multiply,
     multiply_base,
 }
+
+
+#[derive(Debug)]
+#[allow(nonstandard_style)]
+pub enum BossbarOperation{
+    add,
+    get,
+    list,
+    remove,
+    set,
+}
+
+#[derive(Debug)]
+#[allow(nonstandard_style)]
+pub enum BossbarSetOperation{
+    color,
+    max,
+    name,
+    players,
+    style,
+    value,
+    visible,
+}
+
+
+#[derive(Debug)]
+#[allow(nonstandard_style)]
+pub enum BossbarColor{
+    blue,
+    green,
+    pink,
+    purple,
+    red,
+    white,
+    yellow,
+}
+
+#[derive(Debug)]
+#[allow(nonstandard_style)]
+pub enum BossbarStyle{
+    notched_6,
+    notched_10,
+    notched_12,
+    notched_20,
+    progress
+}

@@ -160,5 +160,12 @@ pub trait BanReasonTrait{
     fn reason( self, reason: String) -> Self::Output;
 }
 
+
+//This is for bossbar
+#[doc(hidden)]
+pub trait BossbarID{} // This is like a tagging system where it accepts all thats tagged in it :3
+
+
+
 // how to impl
 // Command::Damage.amount(2).target(Target::nearest_player).build()

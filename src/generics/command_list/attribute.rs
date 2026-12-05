@@ -165,7 +165,7 @@ impl AttributeModifierRemoveTrait for Attribute<ACTIVE,ACTIVE,DEACTIVE,DEACTIVE,
             value: self.value,
             uuid: Some(Property::new().set(uuid)),
             name: self.name,
-            modifier: Some(Property::new().set(AttributeModifier::modifier_add)),
+            modifier: Some(Property::new().set(AttributeModifier::modifier_remove)),
             scale: self.scale,
             value_modifier: self.value_modifier,
 
@@ -184,7 +184,7 @@ impl AttributeModifierValueGetTrait for Attribute<ACTIVE,ACTIVE,DEACTIVE,DEACTIV
             value: self.value,
             uuid: Some(Property::new().set(uuid)),
             name: self.name,
-            modifier: Some(Property::new().set(AttributeModifier::modifier_add)),
+            modifier: Some(Property::new().set(AttributeModifier::modifier_value_get)),
             scale: scale.map(|value| Property::new().set(value)),
             value_modifier: self.value_modifier,
 
