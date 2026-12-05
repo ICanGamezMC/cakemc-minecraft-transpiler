@@ -27,3 +27,8 @@ pub mod all{
     pub use crate::generics::command_list::ban::Ban;
     pub use crate::generics::command_list::ban_ip::BanIP;
 }
+
+pub mod minecraft_commands{
+    pub use crate::generics::traits::*;
+    pub use crate::generics::default_commands::attribute;
+}

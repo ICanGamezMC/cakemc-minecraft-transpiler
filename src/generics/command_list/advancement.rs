@@ -18,7 +18,7 @@ pub struct Advancement<grant_revoke,target,operator,advancement,criterion>{
     pub advancement: Option<Property<AdvancementRoot>>,
     pub criterion: Option<Property<AdvancementCriterion>>,
 
-    state: PhantomData<(grant_revoke,target,operator,advancement,criterion)>
+    pub state: PhantomData<(grant_revoke,target,operator,advancement,criterion)>
 }
 
 // ::new()

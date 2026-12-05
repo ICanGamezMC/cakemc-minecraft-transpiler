@@ -1,6 +1,6 @@
 //! # General properties
 //! Things kept here are used generally for type safety or general capturing of generic data!               
-//! Every command should implement whats in this file for its general component building systems.
+//! Every command should implement whats in this file for it is a general component building system.
 
 /// # Property struct
 /// This struct holds a value and will be the container for all arguments from commands.

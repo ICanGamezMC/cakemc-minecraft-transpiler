@@ -5,10 +5,10 @@ use crate::generics::traits::{NewTrait,TargetTrait,BanReasonTrait};
 use std::marker::PhantomData;
 
 pub struct BanIP<target,reason>{
-    target: Option<Property<String>>,
-    reason: Option<Property<String>>,
+    pub target: Option<Property<String>>,
+    pub reason: Option<Property<String>>,
 
-    state: PhantomData<(target,reason)>
+    pub state: PhantomData<(target,reason)>
 
 }
 

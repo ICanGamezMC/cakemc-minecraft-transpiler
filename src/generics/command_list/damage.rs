@@ -19,7 +19,7 @@ pub struct Damage<amount,target,damage_type,att,by,from>{
     pub by: Option<Property<Target>>,
     pub from: Option<Property<DamageCause>>,
 
-    state: PhantomData<(amount,target,damage_type,att,by,from)>
+    pub state: PhantomData<(amount,target,damage_type,att,by,from)>
 }
 
 

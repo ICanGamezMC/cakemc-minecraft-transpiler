@@ -1,4 +1,4 @@
-//! #Minecraft's UUID System
+//! # Minecraft's UUID System
 /// # Minecraft's UUID
 /// This struct helps auto implement minecrafts UUID based on either u128 input, String input, or &str.         
 /// 

@@ -18,7 +18,7 @@ pub struct Attribute<target,attribute,value,uuid,name,modifier>{
     pub scale: Option<Property<f32>>,
     pub value_modifier: Option<Property<ValueModifier>>,
 
-    state: PhantomData<(target,attribute,value,uuid,name,modifier)>
+    pub state: PhantomData<(target,attribute,value,uuid,name,modifier)>
 }
 
 // ::new()
