@@ -3,6 +3,7 @@
 // End everything in this file with Trait for distiguishing because people won't be using these.
 // only for internal use!
 
+use crate::generics::id_system::ResourceLocationError;
 // also why use both #[doc(hidden)] and #![doc(hidden)] is to act like a 
 // catch all for auto correct in vscode and for any IDE that might skip that main file in the header and makes auto correcting impossible for hypothetical other IDEs
 use crate::generics::selections::{
@@ -161,9 +162,6 @@ pub trait BanReasonTrait{
 }
 
 
-//This is for bossbar
-#[doc(hidden)]
-pub trait BossbarID{} // This is like a tagging system where it accepts all thats tagged in it :3
 
 
 //This is for bossbar maybe other commands
@@ -177,7 +175,7 @@ pub trait AddTrait<T>{
 #[doc(hidden)]
 pub trait GetTrait<T>{
     type Output;
-    fn get( self, value: T) -> Self::Output;
+    fn get( self, value: T) -> Result<Self::Output,ResourceLocationError>;
 }
 
 //This is for bossbar

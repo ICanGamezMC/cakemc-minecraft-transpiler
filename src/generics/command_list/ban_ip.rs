@@ -4,6 +4,7 @@ use crate::generics::property::{Property,ACTIVE,DEACTIVE};
 use crate::generics::traits::{NewTrait,TargetTrait,BanReasonTrait};
 use std::marker::PhantomData;
 
+#[derive(Debug)]
 pub struct BanIP<target,reason>{
     pub target: Option<Property<String>>,
     pub reason: Option<Property<String>>,

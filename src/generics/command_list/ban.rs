@@ -5,6 +5,7 @@ use crate::generics::selections::Target;
 use crate::generics::traits::{NewTrait,TargetTrait,BanReasonTrait};
 use std::marker::PhantomData;
 
+#[derive(Debug)]
 pub struct Ban<target,reason>{
     pub target: Option<Property<Target>>,
     pub reason: Option<Property<String>>,

@@ -14,7 +14,7 @@
 //! 
 //! 
 pub mod generics;
-
+pub mod default;
 
 
 
@@ -26,6 +26,7 @@ pub mod all{
     pub use crate::generics::command_list::attribute::Attribute;
     pub use crate::generics::command_list::ban::Ban;
     pub use crate::generics::command_list::ban_ip::BanIP;
+    pub use crate::generics::command_list::bossbar::Bossbar;
 }
 
 pub mod minecraft_commands{
