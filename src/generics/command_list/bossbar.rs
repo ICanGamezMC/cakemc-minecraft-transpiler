@@ -14,7 +14,7 @@ pub struct Bossbar<operation,set,id,name,max,style,color,targets,value,visible>{
     pub name: Option<Property<String>>,
     pub max: Option<Property<u32>>,
     pub style: Option<Property<BossbarStyle>>,
-    pub color: Option<Property<BossbarColor>>, // color is weird cause it uses boss_bar_color
+    pub color: Option<Property<BossbarColor>>, // color is weird cause it uses boss_bar_color instead of the default minecraft color
     pub targets: Option<Property<Target>>,
     pub value: Option<Property<u32>>,
     pub visible: Option<Property<bool>>,

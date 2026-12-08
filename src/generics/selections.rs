@@ -1,7 +1,7 @@
 #[derive(Debug)]
 #[allow(nonstandard_style)]
 pub enum Target{
-    currect,
+    current,
 }
 
 #[derive(Debug)]

@@ -166,6 +166,47 @@ pub trait BanReasonTrait{
 pub trait BossbarID{} // This is like a tagging system where it accepts all thats tagged in it :3
 
 
+//This is for bossbar maybe other commands
+#[doc(hidden)]
+pub trait AddTrait<T>{
+    type Output;
+    fn add( self, value: T) -> Self::Output;
+}
+
+//This is for bossbar maybe other commands
+#[doc(hidden)]
+pub trait GetTrait<T>{
+    type Output;
+    fn get( self, value: T) -> Self::Output;
+}
+
+//This is for bossbar
+#[doc(hidden)]
+pub trait BossbarListTrait<T>{
+    type Output;
+    fn get( self) -> Self::Output;
+}
+
+//This is for bossbar maybe other commands
+#[doc(hidden)]
+pub trait RemoveTrait<T>{
+    type Output;
+    fn remove( self, value: T) -> Self::Output;
+}
+
+//This is for bossbar maybe other commands
+#[doc(hidden)]
+pub trait SetTrait<T>{
+    type Output;
+    fn set( self, value: T) -> Self::Output;
+}
+
+
+
+
+
+
+
 
 // how to impl
 // Command::Damage.amount(2).target(Target::nearest_player).build()

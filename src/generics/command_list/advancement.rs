@@ -160,3 +160,5 @@ impl<grant_revoke,target,operator,advancement> AdvancementCriterionTrait for Adv
 }
 
 //<grant_revoke,target,operator,advancement,criterion>
+
+// Look for diagnostic::on_unimplemented for the builder trait just in case user still tried to impl .build() when compile says nuh uh
